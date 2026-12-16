@@ -14,7 +14,7 @@
 * The AI generates a **pre-diagnostic report** based on the inputs.
 * It suggests **nearby hospitals** equipped to handle the emergency.
 * While the ambulance is on the way, the system provides **basic first aid instructions** to help during the critical initial moments.
-* 
+  
 🌟 Key Idea
 NexPhora aims to reduce emergency response time and improve survival chances by combining AI-based analysis, real-time communication, and hospital coordination.
 
