@@ -26,4 +26,14 @@ Why this is better:
 * More professional wording
 * Easier for others (or recruiters) to understand quickly
 
+👥 Project Contributions & Credits
 
+Rishika – Frontend Developer: Contributed to the frontend development and UI implementation of the project, working on the following files:
+* attendant.html
+* login.html
+* index.html
+* style.css
+
+Kaushya – Original Ideator & Conceptual Contributor: Originated the project idea and contributed to its initial concept, vision, and overall project planning.
+
+Special thanks to everyone who contributed to making this project possible!
